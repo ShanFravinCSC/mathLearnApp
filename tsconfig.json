@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/index.jsx", "app/App.jsx", "app/screens/QuizScreen.jsx", "app/screens/ProfileScreen.jsx", "app/screens/LessonScreen.jsx", "app/screens/HomeScreen.jsx", "app/screens/CourseScreen.jsx", "app/context/AuthContext.jsx", "app/components/QuizComponent.jsx", "app/components/ProgressBar.jsx", "app/components/CourseCard.jsx", "app/_layout.jsx"  ]
 }
